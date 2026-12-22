@@ -816,7 +816,47 @@ footer {
         padding: 16px;
     }
 }
+/* Clean white theme and consistent headings */
 
+:root {
+    --bg: #FFFFFF;
+    --card: #F8F9FA;
+    --text: #172539;
+    --muted: #626B75;
+    --accent: #172539;
+    --border: #E3E6EA;
+}
+
+body {
+    background: #FFFFFF;
+}
+
+nav {
+    background: rgba(255, 255, 255, 0.96);
+}
+
+h1, h2, h3, h4,
+h1 span, h2 span, h3 span,
+.section-title,
+.eyebrow,
+.logo span {
+    color: #172539;
+}
+
+.tags span {
+    background: #EEF1F5;
+    color: #172539;
+    border-color: #E3E6EA;
+}
+
+.org-initials {
+    background: #EEF1F5;
+    color: #172539;
+}
+
+.timeline-item::before {
+    background: #172539;
+}
 </style>
 </head>
 
